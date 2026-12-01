@@ -9,15 +9,6 @@
     "id": "1762750000000001"
   },
   {
-    "title": "Prepare Presentation",
-    "description": "Final project slides for demo day",
-    "category": "School",
-    "priority": "Medium",
-    "status": "Pending",
-    "deadline": "2026-11-15",
-    "id": "1762750000000002"
-  },
-  {
     "title": "Test Backend APIs",
     "description": "Verify CRUD endpoints & status codes",
     "category": "Development",
